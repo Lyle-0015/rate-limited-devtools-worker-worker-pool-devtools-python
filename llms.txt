@@ -1,0 +1,19 @@
+# rate-limited-devtools-worker-worker-pool-devtools-python
+
+> Consume release jobs with a rate-limited Python worker and developer diagnostics.
+
+## What this repository proves
+
+User outcome: A focused queue boundary for release events, with retry handling, acknowledgement, and useful developer diagnostics.
+Use case: developer-release-queue
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `queue_worker.InfraiClient`
+
+Infrai capabilities used: queue.publish, queue.consume, queue.ack
+Runnable entry points: see README.md
+Verification sources: `test_queue_worker.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
